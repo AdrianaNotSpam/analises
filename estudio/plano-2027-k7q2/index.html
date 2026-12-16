@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0C5952">
+<title>Plano estratégico 2027</title>
+<meta name="claude:search" content="Plano estratégico de 2027 de um estúdio de email marketing, numa página de leitura. Abre pela visão e pelo método em três letras, depois parte do lucro pretendido para a faturação, a rampa mês a mês com três marcos, o número de clientes, a capacidade da equipa, a escada de valor dos serviços, o funil comercial e os OKRs. Lê-se como um relatório editorial com barras, cronogramas e colunas simples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700&family=Arimo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d0d0d);--ink:light-dark(#0d0d0d,#ececec);--soft:light-dark(#5b5b5b,#a9a9a9);
+--rule:light-dark(#e2e2e2,#2a2a2a);--panel:light-dark(#f3f3f1,#171717);
+--verde:#0C5952;--laranja:#E14C22;--azul:#4F67B1;--lilas:#BF90C6;--amarelo:#D7D55C;
+--bar:light-dark(#4F67B1,#7d92d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arimo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Roboto Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:10px}
+h3{font-size:19px;font-weight:500}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(32px,4.5vw,68px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft)}
+.scroll{overflow-x:auto}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);border-bottom:1px solid var(--rule);background:var(--bg)}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--panel)}
+nav a:hover,nav a:focus-visible{background:var(--verde);color:#fff;outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px}
+
+/* topo */
+.hero{background:var(--verde);color:#fff}
+.hero .lead{color:#d6e7e4}
+.tag{display:inline-block;background:var(--amarelo);color:#0d0d0d;font-size:13px;font-weight:700;padding:4px 10px;border-radius:4px;margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;margin-top:28px}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis div{border-top:1px solid rgba(255,255,255,.3);padding:14px 0 6px}
+.kpis b{display:block;font-family:"Roboto Slab",serif;font-size:clamp(26px,3vw,36px);line-height:1.1}
+.kpis span{font-size:14px;color:#cfe3df}
+.ramp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,.8vw,10px);align-items:end;height:clamp(200px,30vw,320px);margin-top:34px;border-bottom:2px solid rgba(255,255,255,.5)}
+.ramp div{position:relative;background:rgba(255,255,255,.28);border-radius:4px 4px 0 0}
+.ramp div.m{background:var(--laranja)}
+.ramp div i{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-style:normal;font-size:12px;white-space:nowrap;padding-bottom:4px;color:#e8f1ef}
+.ramp div.m i{font-weight:700;color:#fff;font-size:13px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(3px,.8vw,10px);font-size:13px;color:#cfe3df;margin-top:6px;text-align:center}
+@media(max-width:620px){.ramp div:not(.m) i{display:none}}
+
+/* visão */
+.vis{background:var(--amarelo);color:#0d0d0d}
+.vis blockquote{margin:0;font-family:"Roboto Slab",serif;font-size:clamp(22px,2.8vw,32px);line-height:1.25;max-width:30ch}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:26px}
+.units div{border-top:2px solid #0d0d0d;padding-top:10px}
+.units b{display:block;font-family:"Roboto Slab",serif;font-size:30px}
+
+.adm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+@media(max-width:600px){.adm{grid-template-columns:1fr}}
+.adm div{background:#0d0d0d;color:#f2f2f2;border-radius:10px;padding:18px}
+.adm span{display:block;font-family:"Roboto Slab",serif;font-size:56px;line-height:1;color:var(--amarelo)}
+.adm b{display:block;font-size:17px;margin:8px 0 6px}
+.adm p{font-size:15px;margin:0;color:#cfcfcf}
+.units strong{display:block;font-size:16px}
+.units p{font-size:15px;margin:6px 0 0}
+/* conta */
+.eq{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:22px 0}
+.eq div{flex:1 1 150px;background:var(--panel);border-radius:8px;padding:14px 16px}
+.eq div.r{background:var(--verde);color:#fff}
+.eq b{display:block;font-family:"Roboto Slab",serif;font-size:28px}
+.eq span{font-size:14px}
+.eq em{flex:0 0 auto;align-self:center;font-style:normal;font-size:26px;color:var(--soft)}
+.cmp{display:grid;gap:12px;margin-top:10px}
+.row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:12px;align-items:center}
+.track{background:var(--panel);border-radius:4px;height:34px;position:relative}
+.fill{height:100%;border-radius:4px;display:flex;align-items:center;padding:0 10px;color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
+.lbl{font-size:14px}
+.warn{border-left:4px solid var(--laranja);padding:10px 14px;background:var(--panel);margin-top:20px;max-width:none}
+
+/* trimestres */
+.q{display:flex;height:64px;border-radius:6px;overflow:hidden;margin:20px 0 10px}
+.q div{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#fff;font-size:13px;overflow:hidden}
+.q b{font-size:16px}
+.qlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:18px}
+.qlist div{border-top:3px solid var(--c);padding-top:10px}
+.qlist h3{margin-bottom:4px}
+
+/* tabela */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--soft);font-size:14px}
+tr.m td{font-weight:700;background:light-dark(#fbe9e3,#2a1712)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;background:var(--azul)}
+.dots{white-space:normal;text-align:left;min-width:9em}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 8px;font-size:14px}
+.legend .dot{vertical-align:middle}
+
+/* capacidade */
+.cap{display:grid;gap:12px;margin-top:16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(20px,4vw,56px)}
+.big{font-family:"Roboto Slab",serif;font-size:clamp(40px,6vw,64px);line-height:1}
+
+/* escada */
+.ladder{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end;margin-top:24px}
+.step{border-radius:8px 8px 0 0;padding:14px 12px;color:#fff;display:flex;flex-direction:column;gap:6px}
+.step small{font-size:13px;opacity:.9}
+.step b{font-family:"Roboto Slab",serif;font-size:19px;line-height:1.15}
+.step .p{font-size:15px;font-weight:700}
+.step .v{margin-top:auto;font-size:13px;border-top:1px solid rgba(255,255,255,.4);padding-top:6px}
+@media(max-width:760px){.ladder{grid-template-columns:1fr}.step{height:auto!important;border-radius:8px}}
+.side{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
+.side div{flex:1 1 240px;border:1px dashed var(--soft);border-radius:8px;padding:12px 14px;font-size:15px}
+.phases{display:grid;grid-template-columns:3fr 3fr 4fr;margin-top:22px;border-radius:8px;overflow:hidden}
+.phases div{padding:14px 14px;color:#fff;font-size:14px}
+.phases b{display:block;font-size:16px;margin-bottom:2px}
+@media(max-width:640px){.phases{grid-template-columns:1fr}}
+
+/* funil */
+.fun{display:grid;gap:8px;margin-top:20px}
+.fun .row{grid-template-columns:minmax(0,11em) minmax(0,1fr)}
+.fun .fill{background:var(--verde)}
+.fun .fill.b{background:var(--laranja)}
+
+/* okrs */
+.okr{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin-top:20px}
+.okr article{background:var(--panel);border-radius:10px;padding:18px}
+.okr h3{margin:4px 0 12px}
+.okr ul{list-style:none;margin:0;padding:0}
+.okr li{padding:9px 0;border-top:1px solid var(--rule);font-size:15px}
+.okr li b{color:var(--laranja)}
+.okr .own{font-size:13px;color:var(--soft);margin-top:8px}
+
+/* q1 */
+.gantt{margin-top:18px;display:grid;gap:6px;font-size:14px}
+.gh,.gr{display:grid;grid-template-columns:minmax(0,15em) repeat(12,minmax(0,1fr));gap:2px;align-items:center}
+.gh span{color:var(--soft);font-size:13px;text-align:center}
+.gr>span:first-child{padding-right:8px}
+.gr i{grid-row:1;height:22px;border-radius:4px;background:var(--c)}
+@media(max-width:640px){.gh,.gr{grid-template-columns:minmax(0,9em) repeat(12,minmax(0,1fr))}.gr>span:first-child{font-size:13px}}
+
+/* ritmo e falta */
+.rhythm{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}
+.rhythm div{border-left:3px solid var(--lilas);padding:4px 0 4px 12px}
+.rhythm b{display:block;font-family:"Roboto Slab",serif;font-size:20px}
+.todo{margin-top:18px}
+.todo td{white-space:normal}
+.todo td:nth-child(3){white-space:nowrap}
+footer{background:var(--verde);color:#d6e7e4;font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<span class="tag">Rascunho para a reunião de 18.12.2026</span>
+<h1>2027: de 6.395 € para 20.000 € por mês, com 40% de margem</h1>
+<p class="lead" style="margin-top:14px">Uma só meta, três marcos: 10.000 € em maio, 15.000 € em setembro, 20.000 € em dezembro. Primeiro o lucro, depois a faturação que o garante.</p>
+<div class="ramp" id="ramp" aria-label="Faturação mensal prevista de janeiro a dezembro de 2027"></div>
+<div class="months" id="months"></div>
+<div class="kpis">
+<div><b>~61.000 €</b><span>lucro do ano</span></div>
+<div><b>~150.700 €</b><span>faturação do ano</span></div>
+<div><b>~40%</b><span>margem anual (mínimo 30%)</span></div>
+<div><b>11 → 21</b><span>clientes ativos, jan a dez</span></div>
+</div>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Secções">
+<a href="#visao">Visão</a><a href="#lucro">Lucro</a><a href="#etapas">Etapas</a><a href="#mes">Mês a mês</a><a href="#capacidade">Capacidade</a><a href="#escada">Escada de valor</a><a href="#funil">Funil</a><a href="#okrs">OKRs</a><a href="#q1">Q1</a><a href="#gestao">Gestão</a><a href="#falta">Falta fechar</a>
+</nav>
+
+<section class="band vis" id="visao">
+<div class="in">
+<h2>Ser a referência de email marketing em Portugal</h2>
+<blockquote>Deixamos de esperar que os clientes nos encontrem. Somos nós a escolha das marcas portuguesas quando querem que a base de dados venda. O ADM é a forma como o fazemos.</blockquote>
+<h3 style="margin-top:30px">O método ADM: três perguntas, por esta ordem</h3>
+<div class="adm">
+<div><span>A</span><b>Atração</b><p>Quem entra na base e como entra? Pop-ups, iscas e formulários que trazem as pessoas certas, e não só mais contactos.</p></div>
+<div><span>D</span><b>Desenho dos flows "tapa-buracos"</b><p>Onde é que a venda se perde? Boas-vindas, carrinho, checkout, navegação e pós-compra: os automatismos que apanham quem está quase a comprar.</p></div>
+<div><span>M</span><b>Máquina de recompra e LTV</b><p>Como é que o cliente volta e deixa mais? Recompra, cross-sell, upsell e recuperação de inativos. É aqui que está o dinheiro que fica na mesa.</p></div>
+</div>
+<p class="note" style="margin-top:14px;color:#3a3a1a">Antes de mexer em alguma coisa, o Diagnóstico ADM diz em que letra está o maior buraco. É por aí que se começa.</p>
+<h3 style="margin-top:30px">Como lá chegamos, todos os meses</h3>
+<div class="units">
+<div><b>3</b><strong>análises de loja por semana</strong><p>É aqui que provocamos o primeiro contacto: analisamos a loja de fora e mostramos o dinheiro que está a perder.</p></div>
+<div><b>2</b><strong>Diagnósticos vendidos por mês</strong><p>O primeiro sim pago (500 €). Diz ao cliente onde está o maior buraco e abre a porta ao projeto.</p></div>
+<div><b>1</b><strong>cliente novo por mês</strong><p>Metade dos Diagnósticos passa a projeto. Cada conversão acima disso é cliente a mais.</p></div>
+<div><b>0</b><strong>semanas sem conteúdo</strong><p>LinkedIn e newsletter todas as semanas, aconteça o que acontecer na entrega.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="lucro">
+<div class="in">
+<h2>Primeiro o lucro, depois a faturação, depois a caixa</h2>
+<p class="lead">Faturação do ano = (lucro + custos fixos) ÷ 0,95, porque ~5% vai para variáveis (comissões de referência).</p>
+<div class="eq">
+<div><span>Lucro que queremos</span><b>61.000 €</b></div><em>+</em>
+<div><span>Custos fixos do ano</span><b>82.200 €</b><span>6.200 €/mês até junho, 7.500 €/mês com o reforço a partir de julho</span></div><em>÷ 0,95</em>
+<div class="r"><span>Faturação necessária</span><b>150.700 €</b></div>
+</div>
+<h3>Meta e pior cenário, lado a lado</h3>
+<div class="cmp" id="cmp"></div>
+<p class="note" style="margin-top:10px">Pior cenário: saem mais 2 avenças (~1.300 €/mês), entram só 2 clientes novos no segundo semestre e 4 Diagnósticos.</p>
+<div class="two" style="margin-top:28px">
+<div>
+<h3>Caixa</h3>
+<p style="margin-top:8px">Reserva de partida de <b>25.958 €</b> (4,6 meses de custos). Na meta, a caixa não desce em nenhum mês: janeiro já fecha positivo. No pior cenário há meses entre 0 € e −500 €, e a reserva aguenta o ano inteiro.</p>
+</div>
+<div>
+<h3>Regras</h3>
+<p style="margin-top:8px">A reserva nunca desce abaixo de <b>~17.000 €</b> (3 meses de custos). Dois meses seguidos negativos, ou reserva abaixo de 20.000 €, obrigam a rever custos.</p>
+</div>
+</div>
+<p class="warn">Se a meta fosse 10.000 € só em dezembro, o ano fechava com ~100.000 € e ~21% de margem, abaixo dos 30%. Com os marcos, os 10.000 € chegam em maio.</p>
+</div>
+</section>
+
+<section class="band" id="etapas" style="background:var(--panel)">
+<div class="in">
+<h2>A faturação concentra-se no segundo semestre</h2>
+<p class="lead">Q3 e Q4 valem 64% do ano. Por isso o Q1 é para montar a máquina comercial, não para faturar.</p>
+<div class="q" id="qbar"></div>
+<div class="qlist" id="qlist"></div>
+</div>
+</section>
+
+<section class="band" id="mes">
+<div class="in">
+<h2>Mês a mês: de onde vem a faturação e quantos clientes isso pede</h2>
+<p class="lead">Faturação nova líquida por mês: ~700 € até maio, ~1.250 € até setembro e ~1.700 € até dezembro. O último troço é o mais exigente e coincide com a entrada do reforço.</p>
+<div class="scroll"><table id="tmes" class="stack"><thead><tr><th>Mês</th><th>Avença / fase 3</th><th>Done-for-you</th><th>Consultoria</th><th>Total</th><th>Meta</th></tr></thead><tbody></tbody></table></div>
+<div class="two" style="margin-top:18px"><p class="note">Pressupostos: a avença começa com os 10 atuais mais a cliente nova (mínimo 850 €). Saem 2 clientes no ano (abril e setembro, ~1.500 €/mês). O done-for-you paga 1.250 € durante 6 meses e depois passa para a fase 3 a 850 €, por isso muda de coluna. Cada consultoria paga 750 €/mês durante 6 meses. O total inclui ~500 €/mês de Diagnósticos (metade é abatida).</p>
+<p class="note"><b style="color:var(--ink)">O que a divisão mostra:</b> são precisos 10 done-for-you e 4 consultorias no ano, mais do que parecia, porque quem acaba a construção desce para 850 €. Em dezembro faltam ~550 € para os 20.000 €: um projeto do Gato Preto fecha a diferença. A Inês trabalha a avença e o done-for-you (19 clientes em dezembro); a consultoria não lhe ocupa tempo.</p></div>
+</div>
+</section>
+
+<section class="band" id="capacidade" style="background:var(--panel)">
+<div class="in">
+<h2>A equipa atual chega aos ~14.000 €, não aos 20.000 €</h2>
+<div class="two" style="margin-top:14px">
+<div>
+<h3>Teto da equipa atual (16 clientes)</h3>
+<div class="cap" id="cap"></div>
+<p class="note" style="margin-top:10px">Capacidade de 16 clientes, o máximo que tivemos em 2026. Na entrega conta a Inês (implementação). Por validar com ela.</p>
+</div>
+<div>
+<h3>Quanto vale um cliente</h3>
+<p style="margin-top:8px"><span class="big">~7.700 €</span><br>de faturação ao longo da relação: 640 € de ticket médio × 12 meses, a duração média de um cliente.</p>
+<p>Os custos são quase todos fixos (5.700 €/mês). Repartidos por 10 clientes dão 570 € por cliente; no pico de 16 descem para ~356 €. Até ao teto, cada cliente novo entra quase todo como lucro.</p>
+<p>Custo por hora: <b>sem dados</b>. Não medimos horas por cliente e faltam as horas contratadas da equipa.</p>
+<h3 style="margin-top:20px">Para passar o teto</h3>
+<p style="margin-top:8px"><b>Reforço</b> de ~1.300 €/mês quando chegarmos aos 14 clientes ou aos 12.000 €/mês (previsto para julho), para não bater no teto em setembro. Ou <b>linhas que não ocupam a implementação</b>: consultoria (quem executa é a equipa do cliente) e a parceria com o Gato Preto (só testamos a implementação).</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="escada">
+<div class="in">
+<h2>Uma escada, o mesmo método em todos os degraus</h2>
+<p class="lead">Diagnosticar, construir, otimizar. O Diagnóstico decide a porta de entrada: quem já tem a máquina construída entra na fase 2 ou na 3. O preço depende da fase.</p>
+<div class="ladder" id="ladder"></div>
+<div class="phases">
+<div style="background:var(--azul)"><b>Fase 1 · Conversão (A e D)</b>Meses 1 a 3. Captação, flows tapa-buracos, campanhas desde o mês 1. 1.250 €/mês.</div>
+<div style="background:var(--verde)"><b>Fase 2 · Retenção (M)</b>Meses 4 a 6. Recompra, cross-sell, recuperação de inativos, segmentação. 1.250 €/mês.</div>
+<div style="background:var(--laranja)"><b>Fase 3 · Otimização contínua</b>Do mês 7 em diante. Campanhas, testes A/B, afinação, relatório mensal. 850 €/mês, renova por trimestre.</div>
+</div>
+<div class="side">
+<div><b>Parceria Gato Preto:</b> 750 € por projeto, só com teste de implementação. É o teste do canal white-label com agências.</div>
+<div><b>Para depois:</b> formação de equipas (só no 2.º semestre, se houver procura) e direção de retenção em regime fractional (2028).</div>
+</div>
+<p class="note" style="margin-top:12px">Soma da escada no ano: ~158.000 €, para uma meta de ~150.700 €. A folga de ~7.000 € é curta; os projetos do Gato Preto alargam-na.</p>
+</div>
+</section>
+
+<section class="band" id="funil" style="background:var(--panel)">
+<div class="in">
+<h2>12 clientes novos começam em 150 análises de loja</h2>
+<p class="lead">O funil de trás para a frente. As taxas são hipóteses, porque não há histórico: reunião para Diagnóstico 50%, Diagnóstico para cliente 50%, análise para reunião 20%. Validar no fim do Q1.</p>
+<div class="fun" id="fun"></div>
+<p class="note" style="margin-top:12px"><span class="dot" style="background:var(--laranja)"></span>Até maio &nbsp; <span class="dot" style="background:var(--verde)"></span>Ano inteiro. Cerca de 60% das reuniões vêm de análises; o resto, de referências e conteúdo. Os 24 Diagnósticos dão 12 dos 14 clientes novos; contamos que os outros 2 cheguem por referência direta, sem Diagnóstico pago.</p>
+</div>
+</section>
+
+<section class="band" id="okrs">
+<div class="in">
+<h2>Três objetivos para 2027</h2>
+<div class="okr" id="okr"></div>
+</div>
+</section>
+
+<section class="band" id="q1" style="background:var(--panel)">
+<div class="in">
+<h2>Q1: montar a máquina comercial em 13 semanas</h2>
+<p class="lead">Janeiro a março de 2027. Cada barra vai do arranque ao prazo.</p>
+<div class="gantt" id="gantt"></div>
+</div>
+</section>
+
+<section class="band" id="gestao">
+<div class="in">
+<h2>Ritmo de gestão 1:1:3:1</h2>
+<div class="rhythm">
+<div><b>1 ano</b>Estratégia em dezembro, revista em junho. Adriana e Mafra.</div>
+<div><b>1 ano</b>Orçamento em dezembro. Adriana e contabilidade.</div>
+<div><b>3 meses</b>OKRs na última semana do trimestre. Adriana, Tiago e Mafra.</div>
+<div><b>1 mês</b>Execução na primeira segunda-feira, com o cashflow fechado. Adriana e Tiago.</div>
+<div><b>1 semana</b>Sexta de manhã, 15 minutos com o Tiago: mínimo comercial e de conteúdo cumprido?</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="falta" style="background:var(--panel)">
+<div class="in">
+<h2>Falta fechar</h2>
+<div class="scroll"><table class="todo stack" id="todo"><thead><tr><th>O que falta</th><th>Dono</th><th>Até</th></tr></thead><tbody></tbody></table></div>
+</div>
+</section>
+
+<footer class="band"><div class="in">notspam.studio · Plano estratégico 2027, rascunho de 16.12.2026. Números de 2026 por validar com a contabilidade.</div></footer>
+
+<script>
+{
+const eur=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €';
+const M=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const F=[7250,7950,8650,9350,10000,11250,12500,13750,15000,16700,18300,20000];
+const C=[11,11,12,12,13,14,14,15,16,17,19,20];
+const R=[[11,7245,0,0,0,0,0],[11,7245,0,0,0,0,250],[11,7245,0,0,1,750,500],[10,6595,1,1250,1,750,500],[10,6595,2,2500,1,750,500],[10,6595,2,2500,2,1500,500],[10,6595,3,3750,2,1500,500],[10,6595,4,5000,2,1500,500],[9,5745,6,7500,2,1500,500],[10,6595,7,8750,2,1500,500],[11,7445,7,8750,3,2250,500],[11,7445,8,10000,2,1500,500]];
+const mk=[4,8,11];
+
+document.getElementById('ramp').innerHTML=F.map((v,i)=>`<div class="${mk.includes(i)?'m':''}" style="height:${v/20000*100}%"><i>${(v/1000).toLocaleString('pt-PT',{maximumFractionDigits:1})}k</i></div>`).join('');
+document.getElementById('months').innerHTML=M.map(m=>`<span>${m}</span>`).join('');
+
+const cmp=[['Meta',150700,61000,'40%'],['Pior cenário',83600,5000,'6%']];
+document.getElementById('cmp').innerHTML=cmp.map(([n,f,l,m])=>`
+<div class="row"><span class="lbl"><b>${n}</b><br>margem ${m}</span>
+<div style="display:grid;gap:4px">
+<div class="track"><div class="fill" style="width:${f/150700*100}%;background:var(--azul)">${eur(f)}</div></div>
+<div class="track" style="height:26px"><div class="fill" style="width:${Math.max(l/150700*100,32)}%;background:var(--verde);font-size:13px">lucro ${eur(l)}</div></div>
+</div></div>`).join('');
+
+const Q=[['Q1 · jan a mar',23850,16,'var(--azul)','Fechar a oferta, reter a carteira e pôr a máquina de análises a andar.'],
+['Q2 · abr a jun',30600,20,'var(--verde)','Primeiros projetos ao preço novo. Marco de 10.000 €/mês em maio.'],
+['Q3 · jul a set',41250,27,'var(--lilas)','Escalar o canal que provou funcionar e contratar o reforço. Marco de 15.000 €/mês em setembro.'],
+['Q4 · out a dez',55000,37,'var(--laranja)','20.000 €/mês em dezembro e o Q1 de 2028 cheio.']];
+document.getElementById('qbar').innerHTML=Q.map(q=>`<div style="flex:${q[2]};background:${q[3]}"><b>${q[2]}%</b><span>${q[0].slice(0,2)}</span></div>`).join('');
+document.getElementById('qlist').innerHTML=Q.map(q=>`<div style="--c:${q[3]}"><h3>${q[0]}</h3><b style="font-family:'Roboto Slab',serif;font-size:24px">${eur(q[1])}</b><p class="note" style="margin-top:6px;color:var(--ink)">${q[4]}</p></div>`).join('');
+
+const cell=(n,v)=>n?`${n} · ${eur(v)}`:'';
+document.querySelector('#tmes tbody').innerHTML=R.map((r,i)=>{const t=r[1]+r[3]+r[5]+r[6];return `<tr class="${mk.includes(i)?'m':''}"><td>${M[i]}</td><td>${cell(r[0],r[1])}</td><td>${cell(r[2],r[3])}</td><td>${cell(r[4],r[5])}</td><td><b>${eur(t)}</b></td><td>${eur(F[i])}</td></tr>`}).join('');
+
+const cap=[['16 × 640 € (ticket de hoje)',10240],['16 × 850 € (preço de tabela)',13600],['8 atuais + 8 novos a 1.250 € + 2 Diagnósticos/mês',15900],['Marco de dezembro',20000]];
+document.getElementById('cap').innerHTML=cap.map(([n,v],i)=>`<div><div class="lbl" style="margin-bottom:4px">${n}</div><div class="track"><div class="fill" style="width:${v/20000*100}%;background:${i==3?'var(--laranja)':'var(--azul)'}">${eur(v)}</div></div></div>`).join('');
+
+const L=[['Degrau 0 · isco','Análise de loja','Grátis','~150 no ano',.45,'#6f6f6f'],
+['Degrau 1 · entrada','Diagnóstico ADM','500 €, abatido se fechar em 30 dias','24 no ano · ~6.000 € líquidos',.6,'var(--lilas)'],
+['Degrau 2','Consultoria','500 € ou 750 €/mês, 6 meses','4 clientes · ~17.000 €',.72,'var(--azul)'],
+['Degrau 3 · core','Done-for-you: construção','7.500 € (6 × 1.250 €)','10 clientes · ~75.000 €',.88,'var(--verde)'],
+['Degrau 3b','Otimização contínua','850 €/mês','carteira atual · ~60.000 €',1,'var(--laranja)']];
+document.getElementById('ladder').innerHTML=L.map(l=>`<div class="step" style="height:${l[4]*300}px;background:${l[5]}"><small>${l[0]}</small><b>${l[1]}</b><span class="p">${l[2]}</span><span class="v">${l[3]}</span></div>`).join('');
+
+const FU=[['Análises de loja',36,150],['Reuniões comerciais',12,48],['Diagnósticos',6,24],['Clientes novos',3,12]];
+document.getElementById('fun').innerHTML=FU.map(([n,a,b])=>`<div class="row"><span class="lbl">${n}</span><div style="display:grid;gap:4px">
+<div class="track" style="height:28px"><div class="fill b" style="width:${Math.max(a/150*100,9)}%">${a}</div></div>
+<div class="track" style="height:28px"><div class="fill" style="width:${Math.max(b/150*100,9)}%">${b}</div></div></div></div>`).join('');
+
+const O=[['Objetivo 1','Deixar de depender da referenciação',[['6','reuniões comerciais por mês'],['14','clientes novos no ano: 10 done-for-you e 4 consultorias (3 até maio)'],['50%','dos clientes novos vindos de canais ativos (análises e conteúdo)']],'Dona: Adriana. KPI de apoio do Tiago: 3 análises de loja por semana.'],
+['Objetivo 2','Tornar o ADM o produto principal',[['24','Diagnósticos vendidos (6 até maio)'],['10','projetos done-for-you ao preço novo'],['640 € → 1.000 €','ticket médio da carteira']],'Dona: Adriana.'],
+['Objetivo 3','Segurar a base que já temos',[['≤ 1.500 €/mês','perdidos em saídas (3.190 € em 2026)'],['100%','dos clientes com reunião de balanço e plano trimestral'],['10 de 10','clientes atuais com pedido de referência']],'Donos: Adriana (KR1 e KR2) e Tiago (KR3).']];
+document.getElementById('okr').innerHTML=O.map(o=>`<article><small class="note">${o[0]}</small><h3>${o[1]}</h3><ul>${o[2].map(k=>`<li><b>${k[0]}</b> ${k[1]}</li>`).join('')}</ul><p class="own">${o[3]}</p></article>`).join('');
+
+/* Q1 em semanas: 1 a 13; colunas de 12 = jan(1-4) fev(5-8) mar(9-12) */
+const G=[['Guião da reunião de balanço',1,2,'var(--lilas)'],['Conversa com os 5 clientes que saíram',1,3,'var(--azul)'],['Primeira edição da newsletter',1,3,'var(--verde)'],['Oferta, preços e proposta prontos',1,5,'var(--laranja)'],['100 lojas-alvo e máquina de análises',1,5,'var(--azul)'],['Programa de referenciação comunicado',2,5,'var(--lilas)'],['Reuniões de balanço com os 10 clientes',3,7,'var(--lilas)'],['24 análises de loja enviadas',5,13,'var(--azul)'],['3 Diagnósticos vendidos',4,13,'var(--laranja)'],['12 semanas de conteúdo cumprido',1,13,'var(--verde)']];
+const W=['Jan','','','','Fev','','','','Mar','','',''];
+document.getElementById('gantt').innerHTML=`<div class="gh"><span></span>${W.map(w=>`<span>${w}</span>`).join('')}</div>`+G.map(g=>`<div class="gr" style="--c:${g[3]}"><span>${g[0]}</span><i style="grid-column:${g[1]+1}/${Math.min(g[2],12)+2}"></i></div>`).join('');
+
+const T=[['Confirmar o lucro alvo de ~61.000 € e os três marcos','Adriana','18.12.2026'],['Validar os preços: Diagnóstico 500 €, construção 1.250 €/mês, otimização 850 €/mês','Adriana e Mafra','18.12.2026'],['Notícia de jornal em 5 anos','Adriana','18.12.2026'],['Proposta da cliente nova (fase 2 ou 3, mínimo 850 €), depois de ver a conta Klaviyo','Adriana','31.12.2026'],['Frase de visão e apresentação à equipa','Adriana','15.01.2027'],['Ponto A com números reais da contabilidade','Adriana e contabilidade','15.01.2027'],['Capacidade real da Inês e horas contratadas da equipa de entrega','Adriana','15.01.2027'],['Volume mensal de projetos do Gato Preto','Adriana','15.01.2027'],['Medir as horas de entrega por cliente durante um mês','Tiago','28.02.2027'],['Formação de equipas: avançar ou não','Adriana','30.06.2027']];
+document.querySelector('#todo tbody').innerHTML=T.map(t=>`<tr><td>${t[0]}</td><td>${t[1]}</td><td>${t[2]}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
