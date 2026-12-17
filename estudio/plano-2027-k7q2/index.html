@@ -187,7 +187,7 @@ footer{background:var(--verde);color:rgba(230,230,230,.8);padding:28px clamp(20p
 <div class="ramp" id="ramp" aria-label="Faturação mensal prevista de janeiro a dezembro de 2027"></div>
 <div class="months" id="months"></div>
 <div class="rcount" id="rcount" aria-label="Número de clientes por tipo em cada mês"></div>
-<div class="rleg"><span><i class="dot" style="background:var(--lilas)"></i>Avença / fase 3</span><span><i class="dot" style="background:var(--laranja)"></i>Done-for-you</span><span><i class="dot" style="background:var(--azul)"></i>Consultoria</span><span><i class="dot" style="background:rgba(230,230,230,.45)"></i>Diagnósticos</span><span>Por baixo dos meses, o n.º de clientes de cada tipo. Em amarelo, os marcos.</span></div>
+<div class="rleg"><span><i class="dot" style="background:var(--laranja)"></i>Done-for-you (todas as fases)</span><span><i class="dot" style="background:var(--azul)"></i>Consultoria</span><span><i class="dot" style="background:rgba(230,230,230,.45)"></i>Diagnósticos</span><span>Por baixo dos meses, o n.º de clientes de cada tipo. Em amarelo, os marcos.</span></div>
 </header>
 
 <main class="body">
@@ -215,7 +215,7 @@ footer{background:var(--verde);color:rgba(230,230,230,.8);padding:28px clamp(20p
 </div>
 <div class="two" style="margin-top:16px">
 <div class="card"><h3 style="margin-bottom:14px">Meta e pior cenário</h3><div class="rows" id="cmp"></div>
-<p class="note" style="margin-top:12px">Pior cenário: saem mais 2 avenças, entram só 2 clientes novos no segundo semestre e 4 Diagnósticos.</p></div>
+<p class="note" style="margin-top:12px">Pior cenário: saem mais 2 clientes, entram só 2 clientes novos no segundo semestre e 4 Diagnósticos.</p></div>
 <div class="card bar"><h3>Caixa</h3>
 <p style="margin-top:8px">Reserva de partida de <span class="ic">25.958 €</span>, 4,6 meses de custos. Na meta, a caixa não desce em nenhum mês. No pior cenário há meses entre 0 € e −500 €, e a reserva aguenta o ano inteiro.</p>
 <p style="margin-top:10px">A reserva nunca desce abaixo de <span class="ic">~17.000 €</span> (3 meses de custos). Dois meses seguidos negativos, ou reserva abaixo de 20.000 €, obrigam a rever custos.</p></div>
@@ -229,10 +229,10 @@ footer{background:var(--verde);color:rgba(230,230,230,.8);padding:28px clamp(20p
 
 <div class="sh eyebrow" id="mes">Mês a mês</div>
 <h2>De onde vem a faturação e quantos clientes isso pede</h2>
-<div class="tw"><table class="t stack" id="tmes"><thead><tr><th>Mês</th><th>Avença / fase 3</th><th>Done-for-you</th><th>Consultoria</th><th>Total</th><th>Meta</th></tr></thead><tbody></tbody></table></div>
+<div class="tw"><table class="t stack" id="tmes"><thead><tr><th>Mês</th><th>Done-for-you</th><th>Consultoria</th><th>Diagnósticos</th><th>Total</th><th>Meta</th></tr></thead><tbody></tbody></table></div>
 <div class="two" style="margin-top:16px">
-<div class="card"><p class="note" style="opacity:.8">Pressupostos: a avença começa com os 10 atuais mais a cliente nova (mínimo 850 €). A consultoria começa com o Gato Preto, a 350 €/mês durante o ano todo. Saem 2 clientes no ano (abril e setembro, ~1.500 €/mês). O done-for-you paga 1.250 € durante 6 meses e depois passa à fase 3 a 850 €, por isso muda de coluna. Cada consultoria nova paga 750 €/mês durante 6 meses. O total inclui ~500 €/mês de Diagnósticos.</p></div>
-<div class="card bar"><p>São precisos <span class="ic">10 done-for-you e 4 consultorias</span> novos no ano, porque quem acaba a construção desce para 850 €. Em dezembro faltam ~200 € para os 20.000 €: um projeto da parceria com o Gato Preto fecha a diferença.</p></div>
+<div class="card"><p class="note" style="opacity:.8">Pressupostos: o done-for-you começa com os 10 clientes atuais, todos na fase 3, mais a cliente nova (mínimo 850 €). A consultoria começa com o Gato Preto, a 350 €/mês durante o ano todo. Saem 2 clientes no ano (abril e setembro, ~1.500 €/mês). É o mesmo serviço, vendido por fases: um cliente novo paga 1.250 € nos primeiros 6 meses (construção) e 850 € a partir daí (fase 3). Por isso a faturação cresce menos do que o número de clientes. Cada consultoria nova paga 750 €/mês durante 6 meses.</p></div>
+<div class="card bar"><p>São precisos <span class="ic">10 clientes done-for-you e 4 consultorias</span> novos no ano, porque quem acaba a construção desce para 850 €. Em dezembro faltam ~200 € para os 20.000 €: um projeto da parceria com o Gato Preto fecha a diferença.</p></div>
 </div>
 
 <div class="sh eyebrow" id="capacidade">Capacidade</div>
@@ -305,10 +305,10 @@ const R=[[11,7245,0,0,1,350,0],[11,7245,0,0,1,350,250],[11,7245,0,0,2,1100,500],
 
 $('ramp').innerHTML=R.map((r,i)=>{const t=r[1]+r[3]+r[5]+r[6];
 const seg=(c,n,v)=>v?`<s class="${c}" style="flex:${v} 1 0"></s>`:'';
-const tip=`${M[i]}: meta ${eur(F[i])}. ${r[0]} avença/fase 3 (${eur(r[1])})`+(r[2]?`, ${r[2]} done-for-you (${eur(r[3])})`:'')+(r[4]?`, ${r[4]} consultoria${r[4]>1?'s':''} (${eur(r[5])})`:'')+(r[6]?`, Diagnósticos (${eur(r[6])})`:'');
-return `<div class="${mk.includes(i)?'m':''}" style="height:${t/20000*100}%" title="${tip}"><span class="st">${seg('av',r[0],r[1])}${seg('df',r[2],r[3])}${seg('co',r[4],r[5])}${seg('dg',0,r[6])}</span><i>${(F[i]/1000).toLocaleString('pt-PT',{maximumFractionDigits:1})}k</i></div>`}).join('');
+const tip=`${M[i]}: meta ${eur(F[i])}. ${r[0]+r[2]} done-for-you (${eur(r[1]+r[3])})`+(r[4]?`, ${r[4]} consultoria${r[4]>1?'s':''} (${eur(r[5])})`:'')+(r[6]?`, Diagnósticos (${eur(r[6])})`:'');
+return `<div class="${mk.includes(i)?'m':''}" style="height:${t/20000*100}%" title="${tip}"><span class="st">${seg('df',1,r[1]+r[3])}${seg('co',r[4],r[5])}${seg('dg',0,r[6])}</span><i>${(F[i]/1000).toLocaleString('pt-PT',{maximumFractionDigits:1})}k</i></div>`}).join('');
 $('months').innerHTML=M.map(m=>`<span>${m}</span>`).join('');
-$('rcount').innerHTML=[['av',0],['df',2],['co',4]].map(([c,k])=>R.map(r=>r[k]?`<span class="${c}">${r[k]}</span>`:'<span></span>').join('')).join('');
+$('rcount').innerHTML=[['df',r=>r[0]+r[2]],['co',r=>r[4]]].map(([c,f])=>R.map(r=>f(r)?`<span class="${c}">${f(r)}</span>`:'<span></span>').join('')).join('');
 
 $('cmp').innerHTML=[['Meta',154900,65000,'42%'],['Pior cenário',83600,5000,'6%']].map(([n,f,l,m])=>`
 <div class="row"><h3>${n}<br><span class="note" style="font-weight:400">margem ${m}</span></h3>
@@ -325,7 +325,7 @@ $('qbar').innerHTML=Q.map(q=>`<div class="${q[3]}" style="flex:${q[2]}"><b>${q[2
 $('qlist').innerHTML=Q.map(q=>`<div class="k ${q[3]}"><span class="eyebrow">${q[0]}</span><b>${eur(q[1])}</b><small>${q[4]}</small></div>`).join('');
 
 const cell=(n,v)=>n?`${n} · ${eur(v)}`:'';
-$('tmes').tBodies[0].innerHTML=R.map((r,i)=>{const t=r[1]+r[3]+r[5]+r[6];return `<tr class="${mk.includes(i)?'m':''}"><td>${M[i]}</td><td>${cell(r[0],r[1])}</td><td>${cell(r[2],r[3])}</td><td>${cell(r[4],r[5])}</td><td><b>${eur(t)}</b></td><td>${eur(F[i])}</td></tr>`}).join('');
+$('tmes').tBodies[0].innerHTML=R.map((r,i)=>{const t=r[1]+r[3]+r[5]+r[6];return `<tr class="${mk.includes(i)?'m':''}"><td>${M[i]}</td><td>${cell(r[0]+r[2],r[1]+r[3])}${r[2]?`<br><span class="note">${r[2]} em construção</span>`:''}</td><td>${cell(r[4],r[5])}</td><td>${r[6]?eur(r[6]):''}</td><td><b>${eur(t)}</b></td><td>${eur(F[i])}</td></tr>`}).join('');
 
 $('cap').innerHTML=[['16 × 640 € (ticket de hoje)',10240,'a'],['16 × 850 € (preço de tabela)',13600,'a'],['8 atuais + 8 novos a 1.250 € + 2 Diagnósticos/mês',15900,'a'],['Marco de dezembro',20000,'l']].map(([n,v,c])=>`<div><div style="font-size:14px;margin-bottom:4px">${n}</div><div class="track"><div class="fill ${c}" style="width:${v/20000*100}%">${eur(v)}</div></div></div>`).join('');
 
