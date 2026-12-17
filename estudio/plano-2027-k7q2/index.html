@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0c5952">
 <title>Plano estratégico 2027</title>
-<meta name="claude:search" content="Plano estratégico de 2027 de um estúdio de email marketing, com a identidade visual do estúdio. Abre pela visão e pelo método em três letras, depois parte do lucro para a faturação, a rampa mês a mês com três marcos, os clientes por tipo, a capacidade da equipa, a escada de valor, o funil comercial e os OKRs. Folha branca sobre fundo bege, cabeçalho verde, cartões coloridos.">
+<meta name="claude:search" content="Plano estratégico de 2027 de um estúdio de email marketing, com a identidade visual do estúdio. Abre pela visão, depois parte do lucro para a faturação, a rampa mês a mês com três marcos, os clientes por tipo, a capacidade da equipa, a escada de valor, o funil comercial e os OKRs. Folha branca sobre fundo bege, cabeçalho verde, cartões coloridos.">
 <link rel="icon" href="assets/favicon.png">
 <style>
 @font-face{font-family:"Rockwell Nova";src:url("fonts/RockwellNova-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
@@ -77,7 +77,7 @@ h3{font-family:var(--sans);font-weight:700;font-size:19px;line-height:1.25;margi
 .k small{font-size:14px;line-height:1.4;opacity:.9}
 .v{background:var(--verde)}.a{background:var(--azul)}.l{background:var(--laranja)}.li{background:var(--lilas)}.p{background:var(--preto)}.y{background:var(--amarelo);color:var(--preto)}
 
-/* destaques (ADM) */
+/* destaques */
 .dest{display:grid;gap:16px}
 .d{display:grid;grid-template-columns:88px minmax(0,1fr);background:#fff;border-radius:16px;overflow:hidden}
 .d>span{display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-weight:800;font-size:40px;color:var(--branco)}
@@ -186,16 +186,8 @@ footer{background:var(--verde);color:rgba(230,230,230,.8);padding:28px clamp(20p
 <div class="sh eyebrow" id="visao">A visão</div>
 <div class="card bar">
 <h2>Ser a referência de email marketing em Portugal</h2>
-<p class="quote" style="margin-top:14px">Deixamos de esperar que os clientes nos encontrem. Somos nós a escolha das marcas portuguesas quando querem que a base de dados <em>venda</em>. O ADM é a forma como o fazemos.</p>
+<p class="quote" style="margin-top:14px">Deixamos de esperar que os clientes nos encontrem. Somos nós a escolha das marcas portuguesas quando querem que a base de dados <em>venda</em>.</p>
 </div>
-
-<div class="sh eyebrow">O método ADM: três perguntas, por esta ordem</div>
-<div class="dest">
-<div class="d"><span class="a">A</span><div><h3>Atração</h3><p>Quem entra na base e como entra? Pop-ups, iscas e formulários que trazem as pessoas certas, e não só mais contactos.</p></div></div>
-<div class="d"><span class="v">D</span><div><h3>Desenho dos flows "tapa-buracos"</h3><p>Onde é que a venda se perde? Boas-vindas, carrinho, checkout, navegação e pós-compra: os automatismos que apanham quem está quase a comprar.</p></div></div>
-<div class="d"><span class="l">M</span><div><h3>Máquina de recompra e LTV</h3><p>Como é que o cliente volta e deixa mais? Recompra, cross-sell, upsell e recuperação de inativos. É aqui que está o dinheiro que fica na mesa.</p></div></div>
-</div>
-<p class="note" style="margin-top:12px">Antes de mexer em alguma coisa, o Diagnóstico ADM diz em que letra está o maior buraco. É por aí que se começa.</p>
 
 <div class="sh eyebrow">Como lá chegamos, todos os meses</div>
 <div class="kpis">
@@ -253,8 +245,8 @@ footer{background:var(--verde);color:rgba(230,230,230,.8);padding:28px clamp(20p
 <p class="lead">Diagnosticar, construir, otimizar. O Diagnóstico decide a porta de entrada: quem já tem a máquina construída entra na fase 2 ou na 3. O preço segue a fase.</p>
 <div class="ladder" id="ladder"></div>
 <div class="phases">
-<div class="a"><b>Fase 1 · Conversão (A e D)</b>Meses 1 a 3. Captação, flows tapa-buracos e campanhas desde o mês 1. 1.250 €/mês.</div>
-<div class="v"><b>Fase 2 · Retenção (M)</b>Meses 4 a 6. Recompra, cross-sell, recuperação de inativos e segmentação. 1.250 €/mês.</div>
+<div class="a"><b>Fase 1 · Conversão</b>Meses 1 a 3. Captação, flows tapa-buracos e campanhas desde o mês 1. 1.250 €/mês.</div>
+<div class="v"><b>Fase 2 · Retenção</b>Meses 4 a 6. Recompra, cross-sell, recuperação de inativos e segmentação. 1.250 €/mês.</div>
 <div class="l"><b>Fase 3 · Otimização contínua</b>Do mês 7 em diante. Campanhas, testes A/B, afinação e relatório mensal. 850 €/mês, renova por trimestre.</div>
 </div>
 <div class="two" style="margin-top:16px">
@@ -325,7 +317,7 @@ $('tmes').tBodies[0].innerHTML=R.map((r,i)=>{const t=r[1]+r[3]+r[5]+r[6];return 
 $('cap').innerHTML=[['16 × 640 € (ticket de hoje)',10240,'a'],['16 × 850 € (preço de tabela)',13600,'a'],['8 atuais + 8 novos a 1.250 € + 2 Diagnósticos/mês',15900,'a'],['Marco de dezembro',20000,'l']].map(([n,v,c])=>`<div><div style="font-size:14px;margin-bottom:4px">${n}</div><div class="track"><div class="fill ${c}" style="width:${v/20000*100}%">${eur(v)}</div></div></div>`).join('');
 
 $('ladder').innerHTML=[['Degrau 0 · isco','Análise de loja','Grátis','~150 no ano',.5,'p'],
-['Degrau 1 · entrada','Diagnóstico ADM','500 €','abatido se fechar em 30 dias · 24 no ano',.62,'li'],
+['Degrau 1 · entrada','Diagnóstico','500 €','abatido se fechar em 30 dias · 24 no ano',.62,'li'],
 ['Degrau 2','Consultoria','500 € ou 750 €/mês','6 meses · 4 clientes · ~17.000 €',.74,'a'],
 ['Degrau 3 · core','Done-for-you: construção','7.500 €','6 × 1.250 € · 10 clientes · ~75.000 €',.88,'v'],
 ['Degrau 3b','Otimização contínua','850 €/mês','carteira atual · ~60.000 €',1,'l']].map(l=>`<div class="step ${l[5]}" style="height:${l[4]*300}px"><span class="eyebrow">${l[0]}</span><b>${l[1]}</b><span class="pr">${l[2]}</span><small>${l[3]}</small></div>`).join('');
@@ -335,7 +327,7 @@ $('fun').innerHTML=[['Análises de loja',36,150],['Reuniões comerciais',12,48],
 <div class="track" style="height:30px"><div class="fill" style="width:${Math.max(b/150*100,9)}%">${b}</div></div></div></div>`).join('');
 
 $('okr').innerHTML=[['Objetivo 1','Deixar de depender da referenciação',[['6','reuniões comerciais por mês'],['14','clientes novos no ano: 10 done-for-you e 4 consultorias (3 até maio)'],['50%','dos clientes novos vindos de canais ativos']],'Dona: Adriana. KPI de apoio do Tiago: 3 análises de loja por semana.'],
-['Objetivo 2','Tornar o ADM o produto principal',[['24','Diagnósticos vendidos (6 até maio)'],['10','projetos done-for-you ao preço novo'],['1.000 €','de ticket médio da carteira (hoje 640 €)']],'Dona: Adriana.'],
+['Objetivo 2','Tornar o done-for-you por fases o produto principal',[['24','Diagnósticos vendidos (6 até maio)'],['10','projetos done-for-you ao preço novo'],['1.000 €','de ticket médio da carteira (hoje 640 €)']],'Dona: Adriana.'],
 ['Objetivo 3','Segurar a base que já temos',[['≤ 1.500 €','por mês perdidos em saídas (3.190 € em 2026)'],['100%','dos clientes com reunião de balanço e plano trimestral'],['10 de 10','clientes atuais com pedido de referência']],'Donos: Adriana (KR1 e KR2) e Tiago (KR3).']]
 .map(o=>`<article><header><span class="eyebrow">${o[0]}</span><h3>${o[1]}</h3></header><ul>${o[2].map(k=>`<li><b>${k[0]}</b>${k[1]}</li>`).join('')}</ul><p class="own">${o[3]}</p></article>`).join('');
 
