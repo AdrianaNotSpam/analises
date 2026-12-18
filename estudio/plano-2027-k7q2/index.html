@@ -277,7 +277,8 @@ footer{background:var(--verde);color:rgba(230,230,230,.8);padding:28px clamp(20p
 
 <div class="sh eyebrow" id="q1">Q1 · janeiro a março</div>
 <h2>Montar a máquina comercial em 13 semanas</h2>
-<div class="card" style="margin-top:14px"><div class="gantt" id="gantt"></div></div>
+<div class="card" style="margin-top:14px"><div class="gantt" id="gantt"></div>
+<p class="note" style="margin-top:12px">As reuniões de balanço de 2027 já estão a acontecer em dezembro, porque os clientes querem fechar a estratégia do ano: ANS e Sara Costa Neves feitas, Casa da Laura a 18.12, Sofia Xavier a 21.12. Em janeiro ficam só as que faltam.</p></div>
 
 <div class="sh eyebrow" id="gestao">Ritmo de gestão 1:1:3:1</div>
 <div class="rhythm">
@@ -345,7 +346,7 @@ $('okr').innerHTML=[['Objetivo 1','Deixar de depender da referenciação',[['2 a
 ['Objetivo 3','Segurar a base que já temos',[['0','clientes perdidos no ano (3.190 €/mês perdidos em 2026)'],['100%','dos clientes com reunião de balanço e plano trimestral'],['10 de 10','clientes atuais com pedido de referência']],'Donos: Adriana (KR1 e KR2) e Tiago (KR3).']]
 .map(o=>`<article><header><span class="eyebrow">${o[0]}</span><h3>${o[1]}</h3></header><ul>${o[2].map(k=>`<li><b>${k[0]}</b>${k[1]}</li>`).join('')}</ul><p class="own">${o[3]}</p></article>`).join('');
 
-const G=[['Guião da reunião de balanço',1,2,'var(--lilas)'],['Conversa com os 5 clientes que saíram',1,3,'var(--azul)'],['Primeira edição da newsletter',1,3,'var(--verde)'],['Oferta, preços e proposta prontos',1,5,'var(--laranja)'],['100 lojas-alvo e máquina de análises',1,5,'var(--azul)'],['Programa de referenciação comunicado',2,5,'var(--lilas)'],['Reuniões de balanço com os 10 clientes',3,7,'var(--lilas)'],['24 análises de loja enviadas',5,13,'var(--azul)'],['2 Diagnósticos vendidos',4,13,'var(--laranja)'],['12 semanas de conteúdo cumprido',1,13,'var(--verde)']];
+const G=[['Reuniões de balanço com os clientes que faltam',1,2,'var(--lilas)'],['Primeira edição da newsletter',1,3,'var(--verde)'],['Diagnóstico definido e página no ar',1,4,'var(--laranja)'],['Oferta, preços e proposta nova fechados',1,6,'var(--laranja)'],['100 lojas-alvo e máquina de análises',1,5,'var(--azul)'],['Programa de referenciação definido e comunicado',2,5,'var(--lilas)'],['24 análises de loja enviadas',5,13,'var(--azul)'],['2 Diagnósticos vendidos',5,13,'var(--laranja)'],['12 semanas de conteúdo cumprido',1,13,'var(--verde)']];
 const W=['Jan','','','','Fev','','','','Mar','','',''];
 $('gantt').innerHTML=`<div class="gh"><span></span>${W.map(w=>`<span>${w}</span>`).join('')}</div>`+G.map(g=>`<div class="gr"><span>${g[0]}</span><i style="grid-column:${g[1]+1}/${Math.min(g[2],12)+2};background:${g[3]}"></i></div>`).join('');
 
