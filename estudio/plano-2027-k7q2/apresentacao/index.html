@@ -312,7 +312,7 @@ details[open] .plus{transform:rotate(45deg)}
 <p class="lead">Diagnosticar, construir, otimizar. Quem tem resultados sobe. Clica para subir degrau a degrau.</p></div>
 <div class="anchor rv">
 <span class="k">O que mostramos sempre primeiro</span>
-<p><strong>Projeto completo: as 3 fases em 12 meses.</strong> Fase por fase seriam 22.500 € em 18 meses. É a âncora: quem não está pronto para o projeto completo entra pela fase 1, a 7.500 €, e a fase 1 parece pequena ao lado.</p>
+<p><strong>Base que vende: as 3 fases em 12 meses.</strong> Fase por fase seriam 22.500 € em 18 meses. É a âncora: quem não está pronto para a Base que vende entra pela Primeira compra, a 7.500 €, que parece pequena ao lado.</p>
 <b>20.000 €</b>
 </div>
 <div class="ladder" id="ladder"></div>
@@ -373,7 +373,7 @@ details[open] .plus{transform:rotate(45deg)}
 <h2>O que não negociamos em 2027</h2></div>
 <div class="rules rv">
 <div class="rule"><h3>Margem mínima de 30%</h3><p>Nenhum projeto novo abaixo de 1.250 €/mês em done-for-you. Abaixo disso é consultoria ou não é cliente.</p></div>
-<div class="rule" style="border-color:var(--laranja)"><h3>A âncora vem primeiro</h3><p>Todas as propostas abrem pelo projeto completo. A fase 1 é a porta, não o ponto de partida da conversa.</p></div>
+<div class="rule" style="border-color:var(--laranja)"><h3>A âncora vem primeiro</h3><p>Todas as propostas abrem pela Base que vende. A Primeira compra é a porta, não o ponto de partida da conversa.</p></div>
 <div class="rule" style="border-color:var(--azul)"><h3>Nenhum cliente sem balanço</h3><p>Todos os trimestres, cada cliente tem reunião de balanço, plano e uma cor: verde, amarelo ou vermelho.</p></div>
 <div class="rule" style="border-color:var(--lilas)"><h3>Números à vista</h3><p>Fecho do mês na primeira segunda-feira. Sexta de manhã, 15 minutos: o mínimo comercial e de conteúdo foi cumprido?</p></div>
 <div class="rule" style="border-color:var(--amarelo)"><h3>Reserva intocável</h3><p>Nunca abaixo de 17.000 €, três meses de custos. Dois meses negativos seguidos obrigam a rever custos.</p></div>
@@ -415,7 +415,7 @@ document.querySelectorAll('.stair').forEach(b=>b.onclick=()=>setM(b.dataset.i));
 /* linhas de receita */
 const LD=[
 {n:'Carteira atual',k:'Otimização contínua',c:'bg',v:sum(0),d:[['Clientes','10, mais a cliente nova de fevereiro'],['Preço','os de hoje; C.P.C. Júnior a 550 € em abril'],['Quem','Adriana na estratégia, Inês na implementação']],p:'O chão do ano. A regra é não perder nenhum.'},
-{n:'Done-for-you novo',k:'O produto que cresce',c:'bl',v:sum(2),d:[['Preço','7.500 € por fase (6 × 1.250 €)'],['Clientes','8 novos, de maio a dezembro'],['Quem','Adriana na estratégia, Inês na implementação']],p:'Conversão, depois retenção, depois otimização. Cada fase dura 6 meses.'},
+{n:'Done-for-you novo',k:'O produto que cresce',c:'bl',v:sum(2),d:[['Preço','7.500 € por fase (6 × 1.250 €)'],['Clientes','8 novos, de maio a dezembro'],['Quem','Adriana na estratégia, Inês na implementação']],p:'Primeira compra, Voltar a comprar, Vender todos os dias. Cada fase dura 6 meses.'},
 {n:'Consultoria',k:'Sem ocupar a implementação',c:'ba',v:sum(3),d:[['Preço','350 € a 750 €/mês'],['Clientes','Gato Preto e 3 novas a partir de outubro'],['Quem','Adriana; a equipa do cliente executa']],p:'A linha que passa o teto da equipa.'},
 {n:'Parceria Gato Preto',k:'White-label com agências',c:'by',v:sum(5),d:[['Preço','750 € por projeto'],['Volume','1 por mês a partir de março (por confirmar)'],['Quem','teste de implementação']],p:'O teste do canal com agências.'},
 {n:'Diagnósticos',k:'A porta de entrada paga',c:'bli',v:sum(4),d:[['Preço','500 €, abatido se fechar em 30 dias'],['Volume','16 no ano'],['Quem','Adriana']],p:'Pago mesmo que o cliente não avance.'}];
@@ -440,8 +440,8 @@ $('qs').innerHTML=QD.map((q,i)=>{const v=T.slice(i*3,i*3+3).reduce((a,b)=>a+b,0)
 const LA=[['Degrau 0 · isco','Análise de loja','Grátis','~160 no ano. Mostra à marca o dinheiro que está a perder.',.45,'bp'],
 ['Degrau 1 · entrada','Diagnóstico','500 €','16 no ano. Abatido se fechar em 30 dias.',.58,'bli'],
 ['Degrau 2','Consultoria','350 € a 750 €/mês','A equipa do cliente executa. 3 novas e o Gato Preto.',.7,'ba'],
-['Degrau 3 · core','Done-for-you por fases','7.500 € por fase','Conversão, retenção, otimização: 6 meses cada. 8 clientes novos.',.86,'bl'],
-['Degrau 4 · âncora','Projeto completo','20.000 €','As 3 fases em 12 meses, à vista ou em mensalidades.',1,'by']];
+['Degrau 3 · core','Done-for-you por fases','7.500 € por fase','Primeira compra, Voltar a comprar, Vender todos os dias: 6 meses cada. 8 clientes novos.',.86,'bl'],
+['Degrau 4 · âncora','Base que vende','20.000 €','As 3 fases em 12 meses, à vista ou em mensalidades.',1,'by']];
 $('ladder').innerHTML=LA.map(l=>`<div class="step ${l[5]}" style="height:${l[4]*360}px"><span class="k">${l[0]}</span><b>${l[1]}</b><span class="pr">${l[2]}</span><small>${l[3]}</small></div>`).join('');
 const steps=[...document.querySelectorAll('.step')];let si=0;
 $('up').onclick=()=>{if(si<steps.length)steps[si++].classList.add('show');if(si>=steps.length)$('up').textContent='Escada completa ✓'};
@@ -465,7 +465,7 @@ $('cl').innerHTML=C.map(c=>`<div class="cr"><span><b style="font-family:var(--sa
 const O=[
 {a:'Comercial',c:'var(--laranja)',o:'Deixar de depender da referenciação',k:[
 ['Gerar reuniões comerciais a partir das análises de loja','0','16','no ano, com ~160 análises (1 em cada 10)','Tiago (máquina) e Adriana (reuniões)',['Lista de 100 lojas-alvo e máquina de análise a funcionar em janeiro','3 análises por semana a partir de fevereiro, cada uma numa página própria','Contacto da pessoa certa de cada marca encontrado antes do envio']],
-['Vender Diagnósticos a partir das reuniões','0','16','no ano, 4 até maio','Adriana',['Diagnóstico definido e com página própria em janeiro','Proposta que abre pelo projeto completo (20.000 €) como âncora','Script de vendas testado nas calls de janeiro e fechado a meados de fevereiro']],
+['Vender Diagnósticos a partir das reuniões','0','16','no ano, 4 até maio','Adriana',['Diagnóstico definido e com página própria em janeiro','Proposta que abre pela Base que vende (20.000 €) como âncora','Script de vendas testado nas calls de janeiro e fechado a meados de fevereiro']],
 ['Fechar clientes novos','0','11','8 done-for-you e 3 consultorias: 8 pelos Diagnósticos, 3 por referência','Adriana',['Programa de referenciação: 500 € por cliente fechado','Pedido de referência a 10 de 10 clientes atuais','Follow-up com data marcada depois de cada Diagnóstico']]]},
 {a:'Operacional',c:'var(--lilas)',o:'Entregar por fases sem perder clientes',k:[
 ['Reduzir os clientes perdidos','3','0','em 2026 perdemos 3.190 €/mês','Adriana',['Reunião de balanço trimestral com cada cliente, com uma cor: verde, amarelo ou vermelho','Relatório mensal com a evolução desde o ponto de partida','Cada cliente sabe em que fase da máquina está']],
@@ -474,7 +474,7 @@ const O=[
 {a:'Estratégico',c:'var(--verde)',o:'Ser vista como quem decide com dados, não como "a do email"',k:[
 ['Gerar reuniões inbound a partir do conteúdo','0','16','no ano, via LinkedIn e newsletter','Adriana',['2 posts de LinkedIn por semana nos formatos que já funcionam: marcas e análises curtas','Interação diária com publicações de potenciais clientes, com a lista preparada pela ferramenta','Perfil e página reposicionados para dados, decisão e estratégia']],
 ['Fazer crescer a newsletter','0','300','subscritores no fim do ano','Adriana',['Primeira edição em janeiro, depois quinzenal','Convite à newsletter em cada análise de loja e em cada post']],
-['Cumprir o mínimo de conteúdo','0','52','de 52 semanas com LinkedIn e newsletter publicados','Adriana, com o Tiago a confirmar à sexta',['Calendário de conteúdo fechado a cada trimestre','Nome do projeto completo e das 3 fases fechado em janeiro']]]},
+['Cumprir o mínimo de conteúdo','0','52','de 52 semanas com LinkedIn e newsletter publicados','Adriana, com o Tiago a confirmar à sexta',['Calendário de conteúdo fechado a cada trimestre','Nomes novos (Base que vende e as 3 fases) na página, na proposta e no conteúdo']]]},
 {a:'Financeiro',c:'var(--azul)',o:'Voltar a uma margem saudável',k:[
 ['Aumentar a faturação mensal','7.105 €','20.000 €','em dezembro, com 10.000 € em maio e 15.000 € em setembro','Adriana',['C.P.C. Júnior de 495 € para 550 € a partir de abril','1 projeto da parceria com o Gato Preto por mês','Fecho do mês na primeira segunda-feira, com o cashflow']],
 ['Subir a margem','~8%','41%','de janeiro para o ano inteiro: ~61.400 € de lucro','Adriana',['Custos fixos até 6.200 €/mês no primeiro semestre','Nenhum done-for-you novo abaixo de 1.250 €/mês']],
@@ -488,7 +488,7 @@ document.querySelectorAll('#otabs button').forEach((b,i)=>b.onclick=()=>setO(i))
 /* q1 */
 const Q1=[['Comercial','var(--laranja)',[['0 → 24','análises de loja enviadas','até 31.03 · Tiago'],['0 → 2','Diagnósticos vendidos','até 31.03 · Adriana'],['0 → 10','clientes com o programa de referenciação','até 31.01 · Adriana']]],
 ['Operacional','var(--lilas)',[['2 → 10','clientes com reunião de balanço de 2027','até 15.01 · Adriana'],['0','saídas no trimestre','até 31.03 · Adriana'],['0% → 100%','clientes com horas medidas','até 28.02 · Tiago']]],
-['Estratégico','var(--verde)',[['12 de 12','semanas com o mínimo de conteúdo','até 31.03 · Adriana'],['0 → 75','subscritores da newsletter','1.ª edição até 15.01'],['3','nomes fechados: projeto completo e fases','até 15.01 · Adriana']]],
+['Estratégico','var(--verde)',[['12 de 12','semanas com o mínimo de conteúdo','até 31.03 · Adriana'],['0 → 75','subscritores da newsletter','1.ª edição até 15.01'],['✓','nomes fechados: Base que vende e as 3 fases','fechado a 18.12.2026']]],
 ['Financeiro','var(--azul)',[['~23.450 €','faturados no trimestre','de 7.105 € em janeiro a 8.745 € em março'],['1','proposta à cliente nova','até 31.12 · Adriana'],['Ponto A','com os números reais da contabilidade','até 15.01 · Adriana']]]];
 $('q1g').innerHTML=Q1.map(a=>`<article><header style="background:${a[1]};color:${a[1]==='var(--lilas)'?'var(--preto)':'var(--branco)'}">${a[0]}</header><ul>${a[2].map(x=>`<li><b>${x[0]}</b>${x[1]}<span>${x[2]}</span></li>`).join('')}</ul></article>`).join('');
 
