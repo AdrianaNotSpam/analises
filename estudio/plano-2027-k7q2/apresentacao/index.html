@@ -90,15 +90,18 @@ h3{font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2;margin
 /* linhas de receita */
 .split{display:flex;height:64px;border-radius:14px;overflow:hidden;margin-top:36px}
 .split div{display:flex;align-items:center;padding:0 12px;font-family:var(--sans);font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;transition:flex-grow .9s ease}
-.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-top:16px}
+.lines{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:16px}
+@media (max-width:1100px){.lines{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}}
+.line header.bg,.line header.by,.line header.bli{color:var(--preto)}
 .line{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.line header{padding:20px 22px;color:var(--branco)}
+.line header{padding:18px 18px;color:var(--branco);display:flex;flex-direction:column;min-height:190px}
+.line header b{margin-top:auto!important}
 .line header .k{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
-.line header b{display:block;font-family:var(--serif);font-size:36px;line-height:1.05;margin-top:6px}
-.line dl{margin:0;padding:14px 22px 6px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px}
+.line header b{display:block;font-family:var(--serif);font-size:clamp(24px,2.2vw,30px);line-height:1.05;margin-top:6px;white-space:nowrap}
+.line dl{margin:0;padding:14px 18px 6px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px}
 .line dt{font-family:var(--sans);font-weight:700;color:var(--verde)}
 .line dd{margin:0}
-.line p{padding:10px 22px 22px;font-size:14px;opacity:.75;margin-top:auto}
+.line p{padding:10px 18px 20px;font-size:14px;opacity:.75;margin-top:auto}
 
 /* caminho */
 .ramp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(4px,1vw,12px);align-items:end;height:clamp(220px,40vh,380px);margin-top:56px;border-bottom:1.5px solid rgba(230,230,230,.4)}
@@ -416,7 +419,7 @@ document.querySelectorAll('.stair').forEach(b=>b.onclick=()=>setM(b.dataset.i));
 
 /* linhas de receita */
 const LD=[
-{n:'Carteira atual',k:'Otimização contínua',c:'bg',v:sum(0),d:[['Clientes','9, mais a cliente nova de fevereiro (o Larbonito sai)'],['Preço','os de hoje; C.P.C. Júnior a 550 € em abril'],['Quem','Adriana na estratégia, Inês na implementação']],p:'O chão do ano. A regra é não perder nenhum.'},
+{n:'Carteira atual',k:'Otimização contínua',c:'bg',v:sum(0),d:[['Clientes','9, mais a cliente nova de janeiro (o Larbonito sai)'],['Preço','os de hoje; C.P.C. Júnior a 550 € em abril'],['Quem','Adriana na estratégia, Inês na implementação']],p:'O chão do ano. A regra é não perder nenhum.'},
 {n:'Done-for-you novo',k:'O produto que cresce',c:'bl',v:sum(2),d:[['Preço','7.500 € por fase (6 × 1.250 €)'],['Clientes','4 novos: março, abril, maio e agosto'],['Quem','Adriana na estratégia, Inês na implementação']],p:'Primeira compra, Voltar a comprar, Vender todos os dias. Cada fase dura 6 meses.'},
 {n:'Consultoria',k:'Sem ocupar a implementação',c:'ba',v:sum(3),d:[['Preço','a partir de 500 €/mês (Gato Preto a 350 €, exceção)'],['Clientes','Gato Preto e 4 novas: abril, junho, julho e outubro'],['Quem','Adriana; a equipa do cliente executa']],p:'A linha que passa o teto da equipa.'},
 {n:'Parceria Gato Preto',k:'White-label com agências',c:'by',v:sum(5),d:[['Preço','750 € por projeto'],['Volume','1 por mês a partir de fevereiro (por confirmar)'],['Quem','teste de implementação']],p:'O teste do canal com agências.'},
