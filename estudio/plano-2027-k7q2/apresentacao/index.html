@@ -256,7 +256,7 @@ details[open] .plus{transform:rotate(45deg)}
 <div class="c bv"><span class="k">Já garantido</span><b>74.200 €</b><small>da carteira atual no ano, com os 9 clientes de hoje, se não perdermos ninguém.</small></div>
 <div class="c bl"><span class="k">O que temos de vender</span><b>31</b><ul class="cl-list"><li>5 done-for-you</li><li>4 consultorias</li><li>22 Diagnósticos</li></ul></div>
 <div class="c ba"><span class="k">O ritmo</span><b>7 até julho</b><small>dos 9 clientes novos. O esforço comercial concentra-se entre março e junho, com 3 Diagnósticos por mês.</small></div>
-<div class="c bp"><span class="k">O ano inteiro</span><b>74.400 €</b><small>de lucro, 48% de margem, sem reforço da equipa.</small></div>
+<div class="c bp"><span class="k">O ano inteiro</span><b>76.200 €</b><small>de lucro, 48% de margem, sem reforço da equipa.</small></div>
 </div>
 </div>
 </section>
@@ -291,7 +291,7 @@ details[open] .plus{transform:rotate(45deg)}
 <div class="in">
 <div class="rv"><span class="tag">O caminho</span>
 <h2>O esforço comercial está na primavera</h2>
-<p class="lead">Mês a mês, por linha de receita. Em amarelo, os meses dos três marcos: 50.000 €, 105.000 € e 150.000 € acumulados. A partir de julho a faturação estabiliza nos 14.000 € a 15.600 € por mês.</p></div>
+<p class="lead">Mês a mês, por linha de receita. Em amarelo, os meses dos três marcos: 50.000 €, 105.000 € e 150.000 € acumulados. A partir de julho a faturação estabiliza entre 14.300 € e 15.900 € por mês.</p></div>
 <div class="rv">
 <div class="ramp" id="ramp" aria-label="Faturação prevista por mês em 2027"></div>
 <div class="months" id="months"></div>
@@ -341,9 +341,9 @@ details[open] .plus{transform:rotate(45deg)}
 <div class="costs rv">
 <div class="cl" id="cl"></div>
 <div class="tot">
-<div><span>Faturação</span><b>156.600 €</b></div>
-<div><span>Custos totais</span><b>82.200 €</b></div>
-<div class="lu"><span>Lucro do ano</span><b>74.400 €</b></div>
+<div><span>Faturação</span><b>158.500 €</b></div>
+<div><span>Custos totais</span><b>82.300 €</b></div>
+<div class="lu"><span>Lucro do ano</span><b>76.200 €</b></div>
 <div><span>Margem</span><b>48%</b></div>
 </div>
 </div>
@@ -402,7 +402,7 @@ const $=id=>document.getElementById(id);
 const M=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
 const mk=[4,8,11];
 /* por mês: carteira atual, done-for-you novo (n, €), consultoria, Diagnósticos, parceria */
-const R=[[6475,1,850,350,0,0],[6115,1,850,350,650,750],[6115,2,2100,350,975,750],[6170,3,3350,950,975,750],[6170,4,4600,950,975,750],[6170,4,4600,1550,975,750],[6170,4,4600,2150,650,750],[6170,5,5850,2150,650,750],[6170,5,5850,2150,650,750],[6170,5,5850,2150,325,750],[6170,5,5850,2150,325,750],[6170,5,5850,1550,0,750]];
+const R=[[6475,1,850,350,0,0],[6115,1,850,350,1000,750],[6115,2,2100,350,1000,750],[6170,3,3350,950,1000,750],[6170,4,4600,950,1000,750],[6170,4,4600,1550,1500,750],[6170,4,4600,2150,1000,750],[6170,5,5850,2150,500,750],[6170,5,5850,2150,1000,750],[6170,5,5850,2150,500,750],[6170,5,5850,2150,500,750],[6170,5,5850,1550,0,750]];
 const tot=r=>r[0]+r[2]+r[3]+r[4]+r[5];
 const T=R.map(tot),Y=T.reduce((a,b)=>a+b,0);
 const L=[{n:'Carteira atual',c:'var(--branco)',i:0},{n:'Done-for-you novo',c:'var(--laranja)',i:2},{n:'Consultoria',c:'var(--azul)',i:3},{n:'Parceria Gato Preto',c:'var(--amarelo)',i:5},{n:'Diagnósticos',c:'var(--lilas)',i:4}];
@@ -410,8 +410,8 @@ const sum=i=>R.reduce((a,r)=>a+r[i],0);
 
 /* marcos */
 const MK=[
-['15','clientes ativos','A cliente nova entra em janeiro e a parceria com o Gato Preto arranca em fevereiro. Os Diagnósticos começam em fevereiro e passam a 3 por mês de março a junho. Três done-for-you novos (março, abril e maio), a primeira consultoria nova em abril e a C.P.C. Júnior a 550 €.','13.400 €','faturados em maio','11','Diagnósticos vendidos até maio'],
-['18','clientes ativos','Duas consultorias novas (junho e julho) e o quarto done-for-you em agosto. O ritmo comercial abranda para 2 Diagnósticos por mês.','15.600 €','faturados em setembro','20','Diagnósticos vendidos até setembro'],
+['15','clientes ativos','A cliente nova entra em janeiro e a parceria com o Gato Preto arranca em fevereiro. Os Diagnósticos começam em fevereiro e passam a 3 por mês de março a junho. Três done-for-you novos (março, abril e maio), a primeira consultoria nova em abril e a C.P.C. Júnior a 550 €.','13.500 €','faturados em maio','11','Diagnósticos vendidos até maio'],
+['18','clientes ativos','Duas consultorias novas (junho e julho) e o quarto done-for-you em agosto. O ritmo comercial abranda para 2 Diagnósticos por mês.','15.900 €','faturados em setembro','20','Diagnósticos vendidos até setembro'],
 ['17','clientes ativos','Mais uma consultoria em outubro. As primeiras consultorias fazem 6 meses: renovam ou sobem para done-for-you. O trimestre serve para encher o início de 2028.','14.300 €','faturados em dezembro','22','Diagnósticos vendidos no ano']];
 const setM=i=>{document.querySelectorAll('.stair').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));const m=MK[i];
 $('mpanel').innerHTML=`<div><span class="k">Equipa a servir</span><b>${m[0]}</b><p>${m[1]}</p></div><div><span class="k">Nesse mês</span><b>${m[3]}</b><p>${m[4]}</p></div><div><span class="k">Funil</span><b>${m[5]}</b><p>${m[6]}</p></div><div style="grid-column:1/-1"><span class="k">O que tem de acontecer</span><p style="font-size:17px;margin-top:6px;opacity:1">${m[2]}</p></div>`};
@@ -463,7 +463,7 @@ $('fun').innerHTML=`<div class="funnel">
 <div class="f by" style="width:56%;color:var(--preto)"><span>Clientes novos pelo funil<em>4 done-for-you e 4 consultorias, além da cliente nova de janeiro</em></span><b>8</b></div>`;
 
 /* custos */
-const C=[['Estrutura atual',74400,'6.200 €/mês o ano todo: equipa, ferramentas, gerência','var(--azul)'],['Variáveis',7800,'5%: comissões de referência','var(--laranja)'],['Reforço de implementação',0,'só se a implementação passar os 16 clientes','var(--lilas)']];
+const C=[['Estrutura atual',74400,'6.200 €/mês o ano todo: equipa, ferramentas, gerência','var(--azul)'],['Variáveis',7900,'5%: comissões de referência','var(--laranja)'],['Reforço de implementação',0,'só se a implementação passar os 16 clientes','var(--lilas)']];
 $('cl').innerHTML=C.map(c=>`<div class="cr"><span><b style="font-family:var(--sans)">${c[0]}</b><br><span style="font-size:13px;opacity:.7">${c[2]}</span></span><div class="trk"><div data-w="${c[1]?Math.max(c[1]/74400*100,22):14}" style="background:${c[3]}">${eur(c[1])}</div></div></div>`).join('');
 
 /* objetivos */
@@ -482,7 +482,7 @@ const O=[
 ['Cumprir o mínimo de conteúdo','0','52','de 52 semanas com LinkedIn e newsletter publicados','Adriana, com o Tiago a confirmar à sexta',['Calendário de conteúdo fechado a cada trimestre','Nomes novos (Base que vende e as 3 fases) na página, na proposta e no conteúdo']]]},
 {a:'Financeiro',c:'var(--azul)',o:'Voltar a uma margem saudável',k:[
 ['Faturar no ano','0 €','150.000 €','com 50.000 € acumulados até maio e 105.000 € até setembro','Adriana',['C.P.C. Júnior de 495 € para 550 € a partir de abril','1 projeto da parceria com o Gato Preto por mês','Fecho do mês na primeira segunda-feira, com o cashflow']],
-['Subir a margem','14%','48%','de janeiro para o ano inteiro: 74.400 € de lucro','Adriana',['Custos fixos até 6.200 €/mês no primeiro semestre','Nenhuma consultoria nova abaixo de 500 €/mês nem done-for-you abaixo de 1.250 €/mês']],
+['Subir a margem','14%','48%','de janeiro para o ano inteiro: 76.200 € de lucro','Adriana',['Custos fixos até 6.200 €/mês no primeiro semestre','Nenhuma consultoria nova abaixo de 500 €/mês nem done-for-you abaixo de 1.250 €/mês']],
 ['Manter a reserva acima do mínimo','25.958 €','≥ 17.000 €','em todos os meses (3 meses de custos)','Adriana',['Alarme: dois meses negativos seguidos ou reserva abaixo de 20.000 € obrigam a rever custos']]]}];
 const setO=i=>{const o=O[i];
 document.querySelectorAll('#otabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j==i);b.style.background=j==i?O[j].c:'#fff'});
@@ -494,7 +494,7 @@ document.querySelectorAll('#otabs button').forEach((b,i)=>b.onclick=()=>setO(i))
 const Q1=[['Comercial','var(--laranja)',[['0 → 24','análises de loja enviadas','até 31.03 · Tiago'],['0 → 5','Diagnósticos vendidos','até 31.03 · Adriana'],['0 → 10','clientes com o programa de referenciação','até 31.01 · Adriana']]],
 ['Operacional','var(--lilas)',[['2 → 10','clientes com reunião de balanço de 2027','até 15.01 · Adriana'],['0','saídas no trimestre','até 31.03 · Adriana'],['0% → 100%','clientes com horas medidas','até 28.02 · Tiago']]],
 ['Estratégico','var(--verde)',[['12 de 12','semanas com o mínimo de conteúdo','até 31.03 · Adriana'],['0 → 75','subscritores da newsletter','1.ª edição até 15.01'],['✓','nomes fechados: Base que vende e as 3 fases','fechado a 18.12.2026']]],
-['Financeiro','var(--azul)',[['26.700 €','faturados no trimestre','de 7.675 € em janeiro a 10.300 € em março'],['1','proposta à cliente nova','até 31.12 · Adriana'],['Ponto A','com os números reais da contabilidade','até 15.01 · Adriana']]]];
+['Financeiro','var(--azul)',[['27.100 €','faturados no trimestre','de 7.675 € em janeiro a 10.300 € em março'],['1','proposta à cliente nova','até 31.12 · Adriana'],['Ponto A','com os números reais da contabilidade','até 15.01 · Adriana']]]];
 $('q1g').innerHTML=Q1.map(a=>`<article><header style="background:${a[1]};color:${a[1]==='var(--lilas)'?'var(--preto)':'var(--branco)'}">${a[0]}</header><ul>${a[2].map(x=>`<li><b>${x[0]}</b>${x[1]}<span>${x[2]}</span></li>`).join('')}</ul></article>`).join('');
 
 /* revelar ao chegar, barras e contagem */
