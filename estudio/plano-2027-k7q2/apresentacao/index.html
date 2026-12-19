@@ -140,6 +140,23 @@ details[open] .plus{transform:rotate(45deg)}
 .anchor .k{font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--amarelo)}
 .anchor b{font-family:var(--serif);font-size:clamp(40px,5vw,64px);line-height:1;color:var(--amarelo);grid-row:1/3;grid-column:2}
 .anchor p{font-size:15px;opacity:.9;max-width:62ch}
+.anchor{display:block!important}.anchor p{margin-top:8px;max-width:80ch!important}
+.cmp2{margin-top:20px;display:grid;gap:10px}
+.cmp2 .row,.cmp2 .axis{display:grid;grid-template-columns:170px 1fr;gap:14px;align-items:center}
+.cmp2 .lab{font-family:var(--sans);font-weight:700;font-size:15px;line-height:1.2}
+.cmp2 .lab.y{color:var(--amarelo)}
+.cmp2 .lab small{display:block;font-family:var(--body,inherit);font-weight:400;font-size:13px;opacity:.85;margin-top:2px}
+.cmp2 .track{position:relative;display:flex;height:46px;border-radius:10px;background:rgba(230,230,230,.08)}
+.cmp2 .ph{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;font-weight:600;color:var(--preto);border-right:2px solid var(--verde-esc,#0f5a52);white-space:nowrap;overflow:hidden}
+.cmp2 .ph:first-child{border-radius:10px 0 0 10px}.cmp2 .ph:last-child{border-radius:0 10px 10px 0;border-right:0}
+.cmp2 .p1{background:var(--laranja);color:var(--branco)}.cmp2 .p2{background:var(--lilas)}.cmp2 .p3{background:var(--azul);color:var(--branco)}
+.cmp2 .bq{background:var(--amarelo);border-radius:10px!important;border:0}
+.cmp2 .gain{position:absolute;left:calc(66.666% + 14px);top:50%;transform:translateY(-50%);font-size:13px;line-height:1.3;color:var(--amarelo);font-weight:600}
+.cmp2 .axis div{position:relative;height:16px;border-top:1px solid rgba(230,230,230,.3)}
+.cmp2 .axis em{position:absolute;top:3px;transform:translateX(-50%);font-style:normal;font-size:11px;opacity:.7}
+.cmp2 .axis em:first-child{transform:none}.cmp2 .axis em:last-child{transform:translateX(-100%)}
+@media (max-width:700px){.cmp2 .row,.cmp2 .axis{grid-template-columns:1fr}.cmp2 .axis span{display:none}.cmp2 .ph{font-size:11px}.cmp2 .ph span{display:none}.cmp2 .gain{font-size:11px}}
+
 @media(max-width:640px){.anchor{grid-template-columns:1fr}.anchor b{grid-row:auto;grid-column:auto}}
 .ladder{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end;margin-top:20px;min-height:360px}
 .step{border-radius:18px;padding:18px 16px;display:flex;flex-direction:column;gap:6px;color:var(--branco);opacity:0;transform:translateY(30px);transition:opacity .5s,transform .5s;pointer-events:none}
@@ -320,8 +337,14 @@ details[open] .plus{transform:rotate(45deg)}
 <p class="lead">Clica para subir degrau a degrau.</p></div>
 <div class="anchor rv">
 <span class="k">O que mostramos sempre primeiro</span>
-<p><strong>Base que vende: as 3 fases em 12 meses.</strong> Fase por fase seriam 22.500 € em 18 meses. É a âncora: quem não está pronto para a Base que vende entra pela fase 1, a 7.500 €, que parece pequena ao lado.</p>
-<b>20.000 €</b>
+<p><strong>A mesma máquina, de duas formas.</strong> A proposta abre sempre pela Base que vende. Quem não está pronto entra pela fase 1, que ao lado parece pequena.</p>
+<div class="cmp2">
+<div class="row"><span class="lab">Fase a fase<small>22.500 € em 18 meses</small></span>
+<div class="track"><i class="ph p1" style="width:33.333%">Conversão<span>&nbsp;· 7.500 €</span></i><i class="ph p2" style="width:33.333%">Retenção<span>&nbsp;· 7.500 €</span></i><i class="ph p3" style="width:33.333%">Otimização<span>&nbsp;· 7.500 €</span></i></div></div>
+<div class="row"><span class="lab y">Base que vende<small>20.000 € em 12 meses</small></span>
+<div class="track"><i class="ph bq" style="width:66.666%">As 3 fases · 20.000 €</i><span class="gain">6 meses mais cedo<br>e 2.500 € a menos</span></div></div>
+<div class="axis"><span></span><div><em style="left:0">mês 0</em><em style="left:33.333%">6</em><em style="left:66.666%">12</em><em style="left:100%">18</em></div></div>
+</div>
 </div>
 <div class="ladder" id="ladder"></div>
 <div class="ctl"><button class="btn" id="up">Subir um degrau ↑</button><button class="btn g" id="all">Mostrar tudo</button></div>
